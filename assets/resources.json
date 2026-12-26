@@ -1,0 +1,183 @@
+[
+ {
+  "description": "Permissions, Logic's edition, version and language, project window.",
+  "mimeType": "application/json",
+  "name": "Health",
+  "uri": "logic://health",
+  "serve": {
+   "command": "health",
+   "params": {}
+  }
+ },
+ {
+  "description": "Name, file, tempo, play state, what is visible.",
+  "mimeType": "application/json",
+  "name": "Project",
+  "uri": "logic://project",
+  "serve": {
+   "command": "project",
+   "params": {}
+  }
+ },
+ {
+  "description": "The track list: name, selected, mute, solo, regions with their bars.",
+  "mimeType": "application/json",
+  "name": "Tracks",
+  "uri": "logic://tracks",
+  "serve": {
+   "command": "tracks",
+   "params": {}
+  }
+ },
+ {
+  "description": "Playing, recording, position, tempo, cycle, metronome, count-in.",
+  "mimeType": "application/json",
+  "name": "Transport",
+  "uri": "logic://transport",
+  "serve": {
+   "command": "transport",
+   "params": {}
+  }
+ },
+ {
+  "description": "Every control-bar switch with its state.",
+  "mimeType": "application/json",
+  "name": "Control bar",
+  "uri": "logic://control-bar",
+  "serve": {
+   "command": "control_bar",
+   "params": {}
+  }
+ },
+ {
+  "description": "Every strip: level in dB, pan, mute, solo, plug-ins, instrument, output.",
+  "mimeType": "application/json",
+  "name": "Mixer",
+  "uri": "logic://mixer",
+  "serve": {
+   "command": "mixer",
+   "params": {}
+  }
+ },
+ {
+  "description": "The markers (opens the Marker List for a moment).",
+  "mimeType": "application/json",
+  "name": "Markers",
+  "uri": "logic://markers",
+  "serve": {
+   "command": "marker",
+   "params": {}
+  }
+ },
+ {
+  "description": "What would spoil a bounce or an export, read-only.",
+  "mimeType": "application/json",
+  "name": "Project audit",
+  "uri": "logic://project/audit",
+  "serve": {
+   "command": "project_audit",
+   "params": {
+    "markers": false
+   }
+  }
+ },
+ {
+  "description": "The tidy-up steps the project needs now.",
+  "mimeType": "application/json",
+  "name": "Cleanup plan",
+  "uri": "logic://project/cleanup-plan",
+  "serve": {
+   "command": "project_cleanup",
+   "params": {
+    "action": "plan",
+    "markers": false
+   }
+  }
+ },
+ {
+  "description": "The server's virtual MIDI port and the MIDI destinations of this Mac.",
+  "mimeType": "application/json",
+  "name": "MIDI ports",
+  "uri": "logic://midi/ports",
+  "serve": {
+   "command": "midi",
+   "params": {}
+  }
+ },
+ {
+  "description": "What the Library shows: filter, columns, open path.",
+  "mimeType": "application/json",
+  "name": "Library",
+  "uri": "logic://library",
+  "serve": {
+   "command": "library",
+   "params": {}
+  }
+ },
+ {
+  "description": "Patch files on this Mac, counted by folder (no Logic needed).",
+  "mimeType": "application/json",
+  "name": "Library on disk",
+  "uri": "logic://library/disk",
+  "serve": {
+   "command": "library",
+   "params": {
+    "scan": "disk"
+   }
+  }
+ },
+ {
+  "description": "The plug-in menu read live: Apple and third party (opens a menu for a moment).",
+  "mimeType": "application/json",
+  "name": "Plug-ins",
+  "uri": "logic://plugins",
+  "serve": {
+   "command": "plugin_list",
+   "params": {
+    "track": 0
+   }
+  }
+ },
+ {
+  "description": "The Session Player editor of the selected region, if any.",
+  "mimeType": "application/json",
+  "name": "Session Players",
+  "uri": "logic://session-players",
+  "serve": {
+   "command": "session_player",
+   "params": {}
+  }
+ },
+ {
+  "description": "Every command by domain, with one line each.",
+  "mimeType": "application/json",
+  "name": "Commands",
+  "uri": "logic://commands",
+  "serve": {
+   "command": "help",
+   "params": {}
+  }
+ },
+ {
+  "description": "The order of calls for common jobs (audit, bounce, export, record…).",
+  "mimeType": "application/json",
+  "name": "Recipes",
+  "uri": "logic://recipes",
+  "serve": {
+   "command": "help",
+   "params": {
+    "topic": "recipes"
+   }
+  }
+ },
+ {
+  "description": "What the server did lately.",
+  "mimeType": "application/json",
+  "name": "Recent calls",
+  "uri": "logic://trace",
+  "serve": {
+   "command": "trace",
+   "params": {}
+  }
+ }
+]

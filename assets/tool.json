@@ -1,0 +1,20 @@
+{
+  "description": "logicorgy · full-stack control of Logic Pro on this Mac, through macOS Accessibility. Call logic {command, params}. Rules: every command reads its result back and answers verified: true only when Logic showed the expected state; anything that changes the project needs confirmed: true in params (reading, transport, panels and selection are free); a Logic dialog is never answered on its own (its text is returned: read it, then use dialog); indexes are 0-based (in mixer and plug-in commands `track` is the mixer strip, 0 = leftmost; `slot` 0 = top insert; in track commands `index` is the position in the track list); most commands leave Logic in the background, a few bring it to the front for a moment, and the app you were using is always put back in front. It does not compose. For the parameters of a command call help {command: 'name'}; help {} gives one line per command. Commands · Start here: help, batch, trace, support, health, compat, project, app, project_audit, project_cleanup, tracks, track_select, track_stack, template · Transport, time and view: transport, record, control_bar, goto, cycle, tempo, tempo_event, marker, zoom, panel · Tracks and regions: new_tracks, track_delete, track_rename, track_duplicate, edit, track_sort, select, region_get, region_notes, region_set, region_move, region_resize, region_menu, stem_split, automation_points, session_player, library, instrument, patch_save · Mixer and routing: mixer, fader, pan, mute, solo, arm, input_monitoring, automation_mode, sends, send, send_level, output, input, strip_menu, strip_setting · Plug-ins: insert, plugin_list, eq_band, open, close, view, params, set, options, preset_menu, preset, preset_save, amplitube, sidechain · Import, bounce, export: midi, import_audio, import_stems, import_midi, export_midi, sequence, bounce, audio_analyze, export_tracks · Any menu, dialog, key command, gesture: find, menu_list, menu, local_menu, context_menu, dialog, key_command, undo, redo, mouse.",
+  "inputSchema": {
+    "properties": {
+      "command": {
+        "description": "One of: help | batch | trace | support | health | compat | project | app | project_audit | project_cleanup | tracks | track_select | track_stack | transport | record | control_bar | goto | cycle | tempo | tempo_event | marker | zoom | panel | new_tracks | track_delete | track_rename | track_duplicate | edit | track_sort | select | region_get | region_notes | region_set | region_move | region_resize | region_menu | stem_split | automation_points | session_player | library | instrument | patch_save | mixer | fader | pan | mute | solo | arm | input_monitoring | automation_mode | sends | send | send_level | output | input | strip_menu | strip_setting | insert | plugin_list | eq_band | open | close | view | params | set | options | preset_menu | preset | preset_save | amplitube | sidechain | midi | import_audio | import_stems | import_midi | export_midi | template | sequence | bounce | audio_analyze | export_tracks | find | menu_list | menu | local_menu | context_menu | dialog | key_command | undo | redo | mouse",
+        "type": "string"
+      },
+      "params": {
+        "description": "Command-specific parameters",
+        "type": "object"
+      }
+    },
+    "required": [
+      "command"
+    ],
+    "type": "object"
+  },
+  "name": "logic"
+}

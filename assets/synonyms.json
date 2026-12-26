@@ -1,0 +1,194 @@
+{
+ "play": [
+  "transport"
+ ],
+ "stop": [
+  "transport"
+ ],
+ "pause": [
+  "transport"
+ ],
+ "start": [
+  "transport"
+ ],
+ "volume": [
+  "fader"
+ ],
+ "level": [
+  "fader",
+  "send_level"
+ ],
+ "gain": [
+  "fader"
+ ],
+ "balance": [
+  "pan"
+ ],
+ "mixer": [
+  "panel"
+ ],
+ "editor": [
+  "panel"
+ ],
+ "library": [
+  "panel",
+  "instrument"
+ ],
+ "inspector": [
+  "panel"
+ ],
+ "metronome": [
+  "control_bar"
+ ],
+ "click": [
+  "control_bar"
+ ],
+ "count_in": [
+  "control_bar"
+ ],
+ "countin": [
+  "control_bar"
+ ],
+ "rename": [
+  "track_rename",
+  "marker"
+ ],
+ "duplicate": [
+  "track_duplicate"
+ ],
+ "delete": [
+  "track_delete"
+ ],
+ "export": [
+  "export_tracks",
+  "bounce"
+ ],
+ "render": [
+  "bounce"
+ ],
+ "mixdown": [
+  "bounce"
+ ],
+ "stems": [
+  "import_stems",
+  "stem_split",
+  "export_tracks"
+ ],
+ "stem": [
+  "import_stems",
+  "stem_split"
+ ],
+ "suno": [
+  "import_stems"
+ ],
+ "zip": [
+  "import_stems"
+ ],
+ "import": [
+  "import_audio",
+  "import_stems",
+  "import_midi"
+ ],
+ "save": [
+  "preset_save",
+  "menu"
+ ],
+ "load": [
+  "preset",
+  "strip_setting",
+  "instrument"
+ ],
+ "patch": [
+  "instrument",
+  "patch_save"
+ ],
+ "plugin": [
+  "insert",
+  "params"
+ ],
+ "plugins": [
+  "insert",
+  "params"
+ ],
+ "effect": [
+  "insert"
+ ],
+ "eq": [
+  "insert",
+  "params"
+ ],
+ "bus": [
+  "send",
+  "output"
+ ],
+ "routing": [
+  "sends",
+  "output",
+  "input"
+ ],
+ "midi": [
+  "sequence",
+  "region_notes"
+ ],
+ "notes": [
+  "region_notes",
+  "sequence"
+ ],
+ "loop": [
+  "cycle",
+  "region_set"
+ ],
+ "bpm": [
+  "tempo"
+ ],
+ "position": [
+  "goto"
+ ],
+ "playhead": [
+  "goto"
+ ],
+ "locate": [
+  "goto"
+ ],
+ "search": [
+  "find"
+ ],
+ "shortcut": [
+  "key_command",
+  "find"
+ ],
+ "click_at": [
+  "mouse"
+ ],
+ "drag": [
+  "mouse",
+  "region_move"
+ ],
+ "status": [
+  "health",
+  "project"
+ ],
+ "info": [
+  "project"
+ ],
+ "list": [
+  "tracks",
+  "help"
+ ],
+ "commands": [
+  "help"
+ ],
+ "drummer": [
+  "session_player",
+  "new_tracks"
+ ],
+ "regions": [
+  "select"
+ ],
+ "quantize": [
+  "region_set"
+ ],
+ "transpose": [
+  "region_set"
+ ]
+}

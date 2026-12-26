@@ -1,0 +1,9 @@
+pub mod amplitube;
+pub mod eq_band;
+pub mod insert;
+pub mod parameters;
+pub mod plugin_list;
+pub mod preset;
+pub mod preset_save;
+pub mod sidechain;
+pub mod window;
